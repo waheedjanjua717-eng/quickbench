@@ -1,0 +1,17 @@
+{
+ "name": "Quickbench",
+ "short_name": "Quickbench",
+ "description": "Free online tools that never upload your files",
+ "start_url": "./",
+ "display": "standalone",
+ "background_color": "#f6f4ee",
+ "theme_color": "#0f766e",
+ "icons": [
+  {
+   "src": "favicon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  }
+ ]
+}
